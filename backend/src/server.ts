@@ -104,10 +104,12 @@ const app = express();
 // Permitimos las peticiones desde el frontend
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: [
+      "http://localhost:5173",
+      "https://TU-URL-FRONTEND.onrender.com",
+    ],
   }),
 );
-const PORT = 3000;
 
 // Permitimos que el servidor reciba y procese datos JSON
 app.use(express.json());
@@ -1247,6 +1249,8 @@ app.get("/api/licitaciones", async (req, res) => {
   }
 });
 // Iniciamos el servidor
+const PORT = process.env.PORT || 3000
+
 app.listen(PORT, () => {
-  console.log(`Servidor iniciado en http://localhost:${PORT}`);
-});
+  console.log(`Servidor escuchando en el puerto ${PORT}`)
+})
