@@ -106,7 +106,7 @@ app.use(
   cors({
     origin: [
       "http://localhost:5173",
-      "https://TU-URL-FRONTEND.onrender.com",
+      "https://licitaciones-web-8od3.onrender.com",
     ],
   }),
 );
