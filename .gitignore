@@ -1,0 +1,14 @@
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+.env
+.env.*
+!.env.example
+
+backend/datos/documentos/
+backend/datos/noviembre-2026/
+backend/datos/plataformas-agregadas-noviembre-2026/
+
+*.zip

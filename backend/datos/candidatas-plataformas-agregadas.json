@@ -1,0 +1,165 @@
+[
+  {
+    "expediente": "962/2026",
+    "titulo": "Servicios de mantenimiento de equipos y aplicaciones informáticas",
+    "organoContratacion": "Parlamento Vasco-Mesa del Parlamento Vasco",
+    "presupuestoSinIVA": 45700,
+    "cpv": [
+      "50323000"
+    ],
+    "coincidenciasTexto": [
+      "aplicaciones informaticas"
+    ],
+    "coincidenciasCPV": [],
+    "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766292/es_doc/index.html",
+    "pcap": [
+      {
+        "nombre": "PCAP.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999560&R01HNoPortal=true"
+      }
+    ],
+    "ppt": [
+      {
+        "nombre": "Agiri teknikoa.pdf",
+        "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999561&R01HNoPortal=true"
+      }
+    ],
+    "adicionales": [],
+    "archivoOrigen": "PlataformasAgregadasSinMenores_20261126_030048_2.atom"
+  },
+  {
+    "expediente": "PcPG/2026/829652",
+    "titulo": "AMT-2027-0009: Contratación del suministro de las suscripciones del software comercial para la textualización y el dictado Invox en el Instituto de Medicina Legal de Galicia",
+    "organoContratacion": "Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA)",
+    "presupuestoSinIVA": 29040,
+    "cpv": [
+      "48000000"
+    ],
+    "coincidenciasTexto": [
+      "software"
+    ],
+    "coincidenciasCPV": [
+      "48000000"
+    ],
+    "enlace": "https://www.contratosdegalicia.gal/licitacion?N=829652",
+    "pcap": [],
+    "ppt": [],
+    "adicionales": [],
+    "archivoOrigen": "PlataformasAgregadasSinMenores_20261126_030048_2.atom"
+  },
+  {
+    "expediente": "8004330008-2026-0011604",
+    "titulo": "L’objecte d’aquest contracte és el subministrament de la plataforma GLPI en modalitat SaaS (Software as a Service), model de distribució on les aplicacions informàtiques s’allotgen al núvol i s’utilitzen a través d’internet, amb la subscripció de les llicències dels productes GLPI i de manteniment i suport per la Diputació de Tarragona i els Consells Comarcals del Camp de Tarragona, Terres de l’Ebre i Baix Penedès.",
+    "organoContratacion": "Diputació de Tarragona",
+    "presupuestoSinIVA": 57600,
+    "cpv": [
+      "48331000"
+    ],
+    "coincidenciasTexto": [
+      "software"
+    ],
+    "coincidenciasCPV": [],
+    "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/eed8f7af-3fd6-4bdd-b7a7-de98a64f5c05/300948818",
+    "pcap": [
+      {
+        "nombre": "PCA_8004330008_2026_0011604.pdf",
+        "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833707/406E60BB62A68B7FB33DFBB90FC218CB"
+      }
+    ],
+    "ppt": [
+      {
+        "nombre": "PPT_8004330008_2026_0011604.pdf",
+        "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833708/F0D0A561A41B7722591273E3D01DBEE3"
+      }
+    ],
+    "adicionales": [],
+    "archivoOrigen": "PlataformasAgregadasSinMenores_20261126_030048_2.atom"
+  },
+  {
+    "expediente": "914787/26",
+    "titulo": "Contracte administratiu de subministrament consistent en la subscripció de llicencies del programari BIMcollab",
+    "organoContratacion": "Àrea Metropolitana de Barcelona",
+    "presupuestoSinIVA": 32793,
+    "cpv": [
+      "48000000"
+    ],
+    "coincidenciasTexto": [],
+    "coincidenciasCPV": [
+      "48000000"
+    ],
+    "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/570d7a9a-2ec6-4a26-89d0-4990beadccff/300948704",
+    "pcap": [
+      {
+        "nombre": "914787-26 plec administratiu.pdf",
+        "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302832984/EF1E0635F2287EBC3D59A69CD4E58ECD"
+      }
+    ],
+    "ppt": [
+      {
+        "nombre": "914787-26 plec tècnic.pdf",
+        "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302832987/98FF69252160B7565D9957764062280C"
+      }
+    ],
+    "adicionales": [],
+    "archivoOrigen": "PlataformasAgregadasSinMenores_20261126_030048_2.atom"
+  },
+  {
+    "expediente": "CONMIX-0310/2026",
+    "titulo": "L’objecte del contracte és el subministrament d’un sistema de digitalització i classificació automàtica de documents de l’arxiu en paper de recursos humans (RRHH) i d’un xatbot per l’espai laboral.\n L’objecte del contracte inclou el següent:\n - Subministrament d’un sistema de digitalització i classificació automatitzat de documents en format paper de l’arxiu de RRHH usant IA i garantir el seu funcionament i suport tècnic al núvol durant 1 any fins que finalitzi el procés de digitalització que farà el personal de RRHH.\n - Subministrament d’un Assistent Virtual web o Xatbot conversacional integrat a l’espai laboral de la intranet municipal per realitzar consultes sobre la normativa, instruccions i conveni laboral, explotant de forma intel·ligent la documentació prèviament carregada usant IA Generativa.",
+    "organoContratacion": "Ajuntament de Reus",
+    "presupuestoSinIVA": 28181.76,
+    "cpv": [
+      "72212220",
+      "48983000",
+      "72420000",
+      "72200000"
+    ],
+    "coincidenciasTexto": [],
+    "coincidenciasCPV": [
+      "72200000"
+    ],
+    "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/d1a0b606-81fb-462d-b1c7-4766eb3b33f6/300948441",
+    "pcap": [
+      {
+        "nombre": "PCAP dilignciat.pdf",
+        "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831738/E999FA2A65356B7BF6DAA741DECA3B64"
+      }
+    ],
+    "ppt": [
+      {
+        "nombre": "Plec prescripcions tècniques dilig.pdf",
+        "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831740/26E0714757E8ACC66A0232185C227FD5"
+      }
+    ],
+    "adicionales": [],
+    "archivoOrigen": "PlataformasAgregadasSinMenores_20261126_030048_2.atom"
+  },
+  {
+    "expediente": "2611MS04",
+    "titulo": "Renovar per un any més la subscripció de les llicències de RedHat actuals. * 17 Red Hat Enterprise Linux Server, Standard (Physical or Virtual Nodes) * 1 Red Hat JBoss Enterprise Application Platform, 16-Core Standard",
+    "organoContratacion": "Corporació Catalana de Mitjans Audiovisuals, SA (CCMA, SA)",
+    "presupuestoSinIVA": 22000,
+    "cpv": [
+      "48700000"
+    ],
+    "coincidenciasTexto": [],
+    "coincidenciasCPV": [
+      "48700000"
+    ],
+    "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/4f2c6e23-791f-4bcb-abf9-fda32fbc0089/300947898",
+    "pcap": [
+      {
+        "nombre": "PCA QC 2611MS04.pdf",
+        "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302829724/7FAD866EDDC8DBBACBE3752C26E01977"
+      }
+    ],
+    "ppt": [
+      {
+        "nombre": "PPT 2611MS04.pdf",
+        "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302829725/925E93E27BC2C1A81C6AF6B604672CAA"
+      }
+    ],
+    "adicionales": [],
+    "archivoOrigen": "PlataformasAgregadasSinMenores_20261126_030048_3.atom"
+  }
+]

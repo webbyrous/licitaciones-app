@@ -1,0 +1,373 @@
+{
+    "licitaciones": [
+        {
+            "expediente": "2026-065",
+            "relevancia": {
+                "nivel": "alta",
+                "explicacion": "Contrato directamente relacionado con software de gestión de recursos humanos y nóminas en modalidad SaaS. Incluye implantación, migración de datos, mantenimiento y soporte."
+            },
+            "quePiden": "El contrato requiere implantar A3INNUVA Laboral – Nóminas en modalidad SaaS, con capacidad para gestionar hasta 800 trabajadores y permitir al menos 8 usuarios concurrentes. Incluye los módulos de gestión de formación y WebServices para integraciones externas, así como el análisis funcional, configuración y puesta en marcha. La adjudicataria deberá realizar la migración completa de la base de datos desde A3EQUIPO, revisar los datos transferidos y proporcionar asistencia especializada. También prestará soporte y mantenimiento durante toda la vigencia del contrato, incluyendo actualizaciones legales, resolución de incidencias y atención a usuarios por teléfono, correo y plataforma web, en castellano y de lunes a viernes de 9:00 a 16:00. Deberá impartir formación gradual y a demanda, con un responsable que acredite al menos cinco años de experiencia.",
+            "cuantoPagan": {
+                "presupuestoSinIVA": 60450,
+                "presupuestoConIVA": 73144.5,
+                "duracion": "3 años desde la formalización del contrato",
+                "prorrogas": "No se contemplan prórrogas",
+                "formaPago": "Facturación mensual. La factura se presenta en el registro de CALVIÀ 2000, SA, mediante facturas@calvia2000.es. La Administración dispone de un máximo de 30 días para aprobar o rechazar la conformidad del servicio y, una vez aprobada, el pago se realiza en un máximo de otros 30 días."
+            },
+            "baremo": {
+                "criterios": [
+                    {
+                        "criterio": "Precio",
+                        "puntos": 80,
+                        "comoSeCalcula": "Se aplica la fórmula (oferta más baja válida / oferta del licitador) × 80."
+                    },
+                    {
+                        "criterio": "Demostración práctica de conocimientos técnicos y funcionales",
+                        "puntos": 20,
+                        "comoSeCalcula": "Valoración mediante una demostración práctica en un entorno de pruebas con datos ficticios. Se evalúan el conocimiento funcional de la aplicación (4 puntos), el diagnóstico y resolución de incidencias (5), los conocimientos laborales, fiscales y de Seguridad Social (3), la organización del soporte (5) y la comunicación con los usuarios (3)."
+                    }
+                ],
+                "formulaPrecio": "(Oferta más baja válida / Oferta del licitador) × 80",
+                "ofertaAnormal": "Se aplican los parámetros establecidos reglamentariamente. El PCAP no establece un umbral o fórmula propia."
+            },
+            "cierre": {
+                "fecha": "2026-12-09",
+                "hora": "23:59",
+                "plataforma": "Plataforma de Contratación del Sector Público (PLACSP)",
+                "presentacion": "Electrónica",
+                "confirmado": true
+            }
+        },
+        {
+            "expediente": "LIC_000014/2026",
+            "relevancia": {
+                "nivel": "parcial",
+                "explicacion": "Contrato principalmente de suministro de hardware informático. Incluye una licencia de AutoCAD LT de tres años, por valor de 1.500 € sin IVA, que justifica su relación parcial con el ámbito del software."
+            },
+            "quePiden": "El contrato tiene por objeto renovar parte del equipamiento informático de SILME, S.A. mediante el suministro de ocho portátiles profesionales de alto rendimiento, dos ordenadores de sobremesa, un monitor y diversos periféricos y accesorios, además de un punto de acceso Wi-Fi compatible con la infraestructura de red H3C existente. Los equipos deben cumplir requisitos técnicos mínimos de rendimiento, memoria, almacenamiento, conectividad, seguridad y garantía oficial del fabricante. También incluye una licencia de AutoCAD LT por tres años, con acceso a actualizaciones, mantenimiento, asistencia técnica y soporte para su instalación y configuración. El software debe permitir exportar y reutilizar la información generada en formatos abiertos, evitando la dependencia exclusiva del proveedor.",
+            "cuantoPagan": {
+                "presupuestoSinIVA": 15185.56,
+                "presupuestoConIVA": 18374.53,
+                "duracion": "Entrega de los suministros en un máximo de 14 días naturales desde la formalización o aceptación. La licencia de AutoCAD LT tiene una duración de 3 años.",
+                "prorrogas": "No se contemplan prórrogas.",
+                "formaPago": "Pago mediante factura electrónica a través de FACE (https://face.gob.es/#/es), en un máximo de 30 días naturales desde la entrega del suministro de cada lote. Código DIR3: I00002380. Debe comunicarse el envío de la factura a servei@silme.es."
+            },
+            "baremo": {
+                "criterios": [
+                    {
+                        "criterio": "Precio",
+                        "puntos": 100,
+                        "comoSeCalcula": "Puntuación = 100 × (precio de licitación − oferta del licitador) / (precio de licitación − oferta más baja). Se valoran las ofertas económicas de los lotes."
+                    }
+                ],
+                "formulaPrecio": "100 × (precio de licitación − oferta del licitador) / (precio de licitación − oferta más baja)",
+                "ofertaAnormal": "Se aplican los parámetros del artículo 85 del Real Decreto 1098/2001 y el procedimiento del artículo 149 de la LCSP."
+            },
+            "cierre": {
+                "fecha": "2026-12-09",
+                "hora": "23:59",
+                "plataforma": "Plataforma de Contratación del Sector Público (PLACSP)",
+                "presentacion": "Electrónica",
+                "confirmado": false
+            }
+        },
+        {
+            "expediente": "26/ANT/59252",
+            "relevancia": {
+                "nivel": "alta",
+                "explicacion": "Contrato directamente relacionado con el suministro de software científico especializado para docencia universitaria, con mantenimiento y soporte técnico."
+            },
+            "quePiden": "El contrato tiene por objeto renovar la licencia Signals ChemDraw University Edition Medium, con capacidad para entre 151 y 300 usuarios, destinada a fines docentes en varios centros de la Universidad de Sevilla. El suministro incluye una cobertura de mantenimiento y soporte técnico durante un año, con asistencia telefónica para la Universidad. También contempla la actualización automática de las versiones del software durante la vigencia del contrato, garantizando la continuidad de su uso en las actividades docentes.",
+            "cuantoPagan": {
+                "presupuestoSinIVA": 21098,
+                "presupuestoConIVA": 25528.58,
+                "duracion": "Hasta el 10 de noviembre de 2027.",
+                "prorrogas": "No se contemplan prórrogas.",
+                "formaPago": "Facturación anual anticipada a partir del 1 de enero de 2027."
+            },
+            "baremo": {
+                "criterios": [
+                    {
+                        "criterio": "Precio",
+                        "puntos": 100,
+                        "comoSeCalcula": "Puntuación = puntuación máxima × oferta más baja / oferta del licitador."
+                    }
+                ],
+                "formulaPrecio": "100 × oferta más baja / oferta del licitador",
+                "ofertaAnormal": "Se consideran las ofertas incursas en los supuestos del artículo 85 del Real Decreto 1098/2001. Se aplica el procedimiento del artículo 149 de la LCSP."
+            },
+            "cierre": {
+                "fecha": "2026-12-02",
+                "hora": "23:59",
+                "plataforma": "Plataforma de Contratación del Sector Público (PLACSP)",
+                "presentacion": "Electrónica",
+                "confirmado": true
+            }
+        },
+        {
+            "expediente": "2026000129/SERV/HAC",
+            "relevancia": {
+                "nivel": "alta",
+                "explicacion": "Contrato directamente relacionado con el mantenimiento, soporte y actualización de dos aplicaciones de software: un sistema de firma electrónica biométrica y una aplicación de control de presencia."
+            },
+            "quePiden": "El contrato tiene por objeto el mantenimiento, soporte técnico y actualización de dos sistemas utilizados por el Ayuntamiento de Burgos. Se divide en dos lotes: el primero comprende el mantenimiento del sistema de firma electrónica biométrica VIDsigner (Validated ID), y el segundo, el mantenimiento de la aplicación de control de presencia Evalos 8 (Primion-Digitek). Ambos servicios incluyen el soporte necesario para garantizar el correcto funcionamiento de las aplicaciones durante la vigencia del contrato.",
+            "cuantoPagan": {
+                "presupuestoSinIVA": 25200,
+                "presupuestoConIVA": 30492,
+                "duracion": "3 años desde la fecha indicada en la adjudicación.",
+                "prorrogas": "Hasta 2 prórrogas anuales, con una duración máxima total de 5 años.",
+                "formaPago": "Pagos mensuales por los servicios realizados, previa presentación de factura conformada en el registro administrativo. Códigos DIR3: oficina contable GE0003029, órgano gestor GE0003030 y unidad tramitadora GE0003042."
+            },
+            "baremo": {
+                "criterios": [
+                    {
+                        "criterio": "Precio",
+                        "puntos": 100,
+                        "comoSeCalcula": "Pi = Pmax × (Ofx / Ofi), donde Ofx es el mayor porcentaje de descuento que no resulte anormal y Ofi el porcentaje de descuento de la oferta valorada."
+                    }
+                ],
+                "formulaPrecio": "Pi = Pmax × (Ofx / Ofi)",
+                "ofertaAnormal": "Se aplican los criterios objetivos del artículo 85 del Real Decreto 1098/2001 y el procedimiento del artículo 149.4 de la LCSP."
+            },
+            "cierre": {
+                "fecha": "2026-12-10",
+                "hora": "23:59",
+                "plataforma": "Plataforma de Contratación del Sector Público (PLACSP)",
+                "presentacion": "Electrónica",
+                "confirmado": true
+            }
+        },
+        {
+            "expediente": "962/2026",
+            "relevancia": {
+                "nivel": "parcial",
+                "explicacion": "Contrato de mantenimiento de equipos e infraestructura informática. Incluye mantenimiento de aplicaciones informáticas según su objeto y CPV, pero los cuatro lotes se centran principalmente en hardware y servicios de soporte, no en desarrollo de software ni inteligencia artificial."
+            },
+            "quePiden": "Servicio de mantenimiento onsite de los equipos e infraestructura informática del Parlamento Vasco, dividido en cuatro lotes: equipos Huawei, librerías de cintas, sistemas Mitel y plataforma HPE SimpliVity. El servicio contempla diagnóstico técnico, asistencia de hardware, suministro y entrega de piezas de repuesto, intervenciones presenciales y gestión y escalado de incidencias. El PPT establece un tiempo de respuesta de 8 horas laborables para el lote Huawei.",
+            "cuantoPagan": {
+                "presupuestoSinIVA": 45700,
+                "presupuestoConIVA": 55297,
+                "duracion": "1 año, desde el 1 de enero de 2027.",
+                "prorrogas": "No se contemplan prórrogas.",
+                "formaPago": "Pagos parciales semestrales. El precio se determina a tanto alzado y las ofertas que superen el presupuesto de cada lote sin IVA serán rechazadas."
+            },
+            "baremo": {
+                "criterios": [
+                    {
+                        "criterio": "Calidad técnica de la oferta: índice, versión, autor y contacto",
+                        "puntos": 5,
+                        "comoSeCalcula": "Se valora la existencia y el detalle del índice, versión del documento, autor y datos de contacto."
+                    },
+                    {
+                        "criterio": "Equipamiento a mantener",
+                        "puntos": 5,
+                        "comoSeCalcula": "Se valora la descripción del equipamiento incluido en el servicio."
+                    },
+                    {
+                        "criterio": "Alcance del servicio ofertado",
+                        "puntos": 5,
+                        "comoSeCalcula": "Se valora la descripción del alcance del servicio de mantenimiento."
+                    },
+                    {
+                        "criterio": "Procedimiento de escalado de incidencias",
+                        "puntos": 5,
+                        "comoSeCalcula": "Se valora el procedimiento de escalado mediante teléfono, web, correo electrónico o aplicación."
+                    },
+                    {
+                        "criterio": "Medios humanos, técnicos y certificaciones",
+                        "puntos": 5,
+                        "comoSeCalcula": "Se valora la descripción de los medios humanos y técnicos y las certificaciones personales y de empresa relacionadas, cuando existan."
+                    },
+                    {
+                        "criterio": "Oferta económica",
+                        "puntos": 75,
+                        "comoSeCalcula": "POE es el precio de la oferta más económica y POV el precio de la oferta que se está valorando. Fórmula: (POE / POV) × 75."
+                    }
+                ],
+                "formulaPrecio": "(POE / POV) × 75. POE = precio de la oferta más económica; POV = precio de la oferta valorada.",
+                "ofertaAnormal": "No se establece un umbral de anormalidad basado en el precio. Se consideran anormales, en cuanto a la oferta en su conjunto, aquellas que no garanticen las condiciones salariales del personal."
+            },
+            "cierre": {
+                "fecha": "No localizada en los fragmentos disponibles.",
+                "hora": "No localizada en los fragmentos disponibles.",
+                "plataforma": "Perfil del contratante del Parlamento Vasco.",
+                "presentacion": "Electrónica. El PCAP contempla la presentación mediante archivos electrónicos.",
+                "confirmado": false
+            }
+        },
+        {
+            "expediente": "PcPG/2026/829652",
+            "relevancia": {
+                "nivel": "alta",
+                "explicacion": "Contrato de suscripción de software para textualización y dictado, directamente relacionado con soluciones informáticas."
+            },
+            "quePiden": "Suscripción de software comercial Invox para la textualización y el dictado en el Instituto de Medicina Legal de Galicia. No se dispone de los pliegos descargados para concretar las funcionalidades, el alcance del servicio o las condiciones técnicas.",
+            "cuantoPagan": {
+                "presupuestoSinIVA": 29040,
+                "presupuestoConIVA": null,
+                "duracion": "No localizada en la documentación disponible.",
+                "prorrogas": "No localizadas en la documentación disponible.",
+                "formaPago": "No localizada en la documentación disponible."
+            },
+            "baremo": {
+                "criterios": [],
+                "formulaPrecio": "No disponible: no se han podido consultar los pliegos.",
+                "ofertaAnormal": "No disponible: no se han podido consultar los pliegos."
+            },
+            "cierre": {
+                "fecha": "No localizada",
+                "hora": "No localizada",
+                "plataforma": "Portal de Contratos de Galicia.",
+                "presentacion": "No confirmada en la documentación disponible.",
+                "confirmado": false
+            }
+        },
+        {
+            "expediente": "8004330008-2026-0011604",
+            "relevancia": {
+                "nivel": "total",
+                "explicacion": "Contrato directamente relacionado con software y gestión de servicios TIC. Incluye el suministro de la plataforma GLPI, su alojamiento, licencias y mantenimiento avanzado."
+            },
+            "quePiden": "Suministro e implantación de la plataforma GLPI en modalidad SaaS para la Diputació de Tarragona y los consejos comarcales del Camp de Tarragona, Terres de l'Ebre y Baix Penedès. Incluye licencias para hasta 50 usuarios técnicos, hosting en nube privada y mantenimiento avanzado. La solución debe incorporar catálogo de servicios, gestión de tickets, inventario de activos y base de conocimiento, además de integraciones, plugins y acceso a los datos.",
+            "cuantoPagan": {
+                "presupuestoSinIVA": 57600,
+                "presupuestoConIVA": 69696,
+                "duracion": "4 años. Las licencias entrarán en vigor el 1 de enero de 2027 o en la fecha de formalización si es posterior.",
+                "prorrogas": "No se contemplan prórrogas.",
+                "formaPago": "No se ha podido confirmar la periodicidad y las condiciones exactas de facturación en los fragmentos recuperados."
+            },
+            "baremo": {
+                "criterios": [
+                    {
+                        "criterio": "Oferta económica",
+                        "puntos": 20,
+                        "comoSeCalcula": "Se valoran importes sin IVA. Fórmula: Pv = [1 - ((Ov - Om) / IL) × (1 / VP)] × P. VP = 1, IL = 57.600 € y P = 20. Las ofertas superiores al presupuesto base quedan excluidas."
+                    },
+                    {
+                        "criterio": "Mejoras",
+                        "puntos": 80,
+                        "comoSeCalcula": "Valoración automática de mejoras sobre las prestaciones mínimas: disponibilidad mensual de la plataforma (hasta 10 puntos), ampliación del mantenimiento y soporte (hasta 15 puntos), plugins adicionales, explotación de datos e integración con herramientas de la Diputación y funcionalidades e integración en dispositivos móviles. No se desglosan aquí las puntuaciones de los subapartados que no se han podido verificar."
+                    }
+                ],
+                "formulaPrecio": "Pv = [1 - ((Ov - Om) / IL) × (1 / VP)] × P. VP = 1; IL = 57.600 €; P = 20. Ov = oferta valorada; Om = oferta más económica.",
+                "ofertaAnormal": "El PCAP remite a los parámetros objetivos del Anexo XII. No se ha recuperado un umbral numérico específico de anormalidad para este expediente; no debe confundirse con el umbral del 20% localizado en otro contrato."
+            },
+            "cierre": {
+                "fecha": "No localizada en los fragmentos recuperados.",
+                "hora": "No localizada en los fragmentos recuperados.",
+                "plataforma": "Perfil del contratante de la Diputació de Tarragona, en la Plataforma de Serveis de Contractació Pública de Catalunya.",
+                "presentacion": "Electrónica.",
+                "confirmado": false
+            }
+        },
+        {
+            "expediente": "914787/26",
+            "relevancia": {
+                "nivel": "total",
+                "explicacion": "Contrato directamente relacionado con software. Tiene por objeto la suscripción de licencias del programa BIMcollab."
+            },
+            "quePiden": "Suministro de suscripciones de licencias del software BIMcollab para la Àrea Metropolitana de Barcelona. El contrato comprende el suministro de las suscripciones y la entrega de los códigos de activación o claves de licencia, así como la acreditación del derecho de uso. Las características y cantidades concretas se recogen en el pliego técnico.",
+            "cuantoPagan": {
+                "presupuestoSinIVA": 32793,
+                "presupuestoConIVA": 39679.53,
+                "duracion": "3 años, con distribución presupuestaria entre los ejercicios 2027, 2028 y 2029.",
+                "prorrogas": "No se contemplan prórrogas.",
+                "formaPago": "El pago se realiza mediante factura, conforme a los plazos y condiciones del artículo 216 de la LCSP. El presupuesto se distribuye en tres anualidades de 13.226,51 € IVA incluido; no se ha confirmado que esa distribución implique una factura anual."
+            },
+            "baremo": {
+                "criterios": [
+                    {
+                        "criterio": "Importe total del suministro de las suscripciones BIMcollab",
+                        "puntos": 100,
+                        "comoSeCalcula": "Único criterio de adjudicación: precio total sin IVA. La oferta de menor importe obtiene 100 puntos; la oferta que coincide con el presupuesto de referencia obtiene 0 puntos. Las ofertas que superen el presupuesto base quedan excluidas. Se aplica un criterio de proporcionalidad."
+                    }
+                ],
+                "formulaPrecio": "El PCAP indica que se aplica una fórmula de proporcionalidad, pero la expresión matemática concreta no aparece completa en los fragmentos recuperados. No se debe sustituir por una fórmula supuesta.",
+                "ofertaAnormal": "Las ofertas anormalmente bajas se determinan en función del número de ofertas presentadas, aplicando los parámetros del artículo 85 del Real Decreto 1098/2001 (RGLCAP), y el procedimiento del artículo 149 de la LCSP."
+            },
+            "cierre": {
+                "fecha": "No localizada en los fragmentos recuperados.",
+                "hora": "No localizada en los fragmentos recuperados.",
+                "plataforma": "Perfil del contratante de la Àrea Metropolitana de Barcelona, en la Plataforma de Serveis de Contractació Pública de Catalunya.",
+                "presentacion": "Electrónica.",
+                "confirmado": false
+            }
+        },
+        {
+            "expediente": "CONMIX-0310/2026",
+            "relevancia": {
+                "nivel": "total",
+                "explicacion": "Contrato directamente relacionado con desarrollo de software e inteligencia artificial. Incluye la implantación de un sistema de digitalización y clasificación automática de documentos y un chatbot integrado en la intranet municipal."
+            },
+            "quePiden": "Suministro e instalación de un sistema de digitalización y clasificación automática de documentos del archivo en papel de Recursos Humanos del Ayuntamiento de Reus. También se solicita un asistente virtual web o chatbot conversacional integrado en el espacio laboral de la intranet municipal. El proyecto incluye integración con los sistemas municipales, inteligencia artificial, gobernanza de datos, alojamiento en la nube, ciberseguridad y accesibilidad digital. Se requiere además soporte y mantenimiento de los sistemas durante un año.",
+            "cuantoPagan": {
+                "presupuestoSinIVA": 28181.76,
+                "presupuestoConIVA": 34099.93,
+                "duracion": "18 meses: los primeros 6 meses corresponden al suministro e instalación de los sistemas y los 12 meses siguientes al soporte, mantenimiento y servicios en la nube.",
+                "prorrogas": "No se contempla una prórroga. El valor estimado incluye posibles modificaciones de hasta el 20% del presupuesto inicial.",
+                "formaPago": "No se ha podido confirmar en los fragmentos recuperados la periodicidad exacta de facturación ni las condiciones completas de pago."
+            },
+            "baremo": {
+                "criterios": [
+                    {
+                        "criterio": "Precio del sistema de digitalización y clasificación automática de documentos del archivo de RRHH",
+                        "puntos": 67,
+                        "comoSeCalcula": "Oferta económica para el suministro e instalación. Importe máximo: 18.798,50 € sin IVA. Se aplica la fórmula Pi = Pmax × (IMax - Ov) / (IMax - Om)."
+                    },
+                    {
+                        "criterio": "Precio del asistente virtual web o chatbot conversacional integrado en la intranet municipal",
+                        "puntos": 13,
+                        "comoSeCalcula": "Oferta económica para el suministro e instalación. Importe máximo: 3.759,70 € sin IVA. Se aplica la fórmula Pi = Pmax × (IMax - Ov) / (IMax - Om)."
+                    },
+                    {
+                        "criterio": "Precio del soporte, mantenimiento y servicio en la nube",
+                        "puntos": 20,
+                        "comoSeCalcula": "Oferta económica para el soporte, mantenimiento y servicios en la nube. Importe máximo: 5.623,56 € sin IVA. Se aplica la fórmula Pi = Pmax × (IMax - Ov) / (IMax - Om)."
+                    }
+                ],
+                "formulaPrecio": "Pi = Pmax × (IMax - Ov) / (IMax - Om). Pmax = puntuación máxima del criterio; Pi = puntuación obtenida; Om = importe más bajo ofertado sin IVA; Ov = importe de la oferta valorada sin IVA; IMax = importe máximo de licitación sin IVA. La puntuación se redondea a dos decimales.",
+                "ofertaAnormal": "No se ha podido recuperar un umbral o parámetro numérico concreto de anormalidad en los fragmentos disponibles. No se debe inventar un porcentaje ni atribuirle un criterio normativo no confirmado."
+            },
+            "cierre": {
+                "fecha": "10 días hábiles desde el día siguiente a la publicación del anuncio. La fecha exacta no se ha confirmado en el fragmento recuperado.",
+                "hora": "No localizada.",
+                "plataforma": "Perfil del contratante del Ajuntament de Reus.",
+                "presentacion": "Electrónica, mediante la herramienta de presentación telemática de ofertas del perfil del contratante.",
+                "confirmado": false
+            }
+        },
+        {
+            "expediente": "2611MS04",
+            "relevancia": {
+                "nivel": "total",
+                "explicacion": "Contrato directamente relacionado con software. Tiene por objeto la renovación de suscripciones de Red Hat Enterprise Linux Server y Red Hat JBoss Enterprise Application Platform."
+            },
+            "quePiden": "Suministro y renovación durante un año de las suscripciones de licencias Red Hat de la Corporació Catalana de Mitjans Audiovisuals. Incluye 17 suscripciones Red Hat Enterprise Linux Server Standard (nodos físicos o virtuales) y una suscripción Red Hat JBoss Enterprise Application Platform, 16-Core Standard. Se trata de renovar las suscripciones existentes para mantener su continuidad.",
+            "cuantoPagan": {
+                "presupuestoSinIVA": 22000,
+                "presupuestoConIVA": 26620,
+                "duracion": "1 año.",
+                "prorrogas": "No se contemplan prórrogas.",
+                "formaPago": "No se ha localizado en los fragmentos recuperados una condición específica sobre el momento o la periodicidad de facturación y pago."
+            },
+            "baremo": {
+                "criterios": [
+                    {
+                        "criterio": "Oferta económica total por las suscripciones Red Hat",
+                        "puntos": 100,
+                        "comoSeCalcula": "Criterio automático basado exclusivamente en el precio total sin IVA. La oferta más económica obtiene 100 puntos y las demás reciben una puntuación proporcional mediante la fórmula P = N × (Om / Ov). Las ofertas que superen el importe máximo de licitación de alguno de los conceptos quedan excluidas."
+                    }
+                ],
+                "formulaPrecio": "P = N × (Om / Ov). P = puntuación obtenida; N = puntuación máxima (100); Om = oferta económica más baja; Ov = oferta económica que se está valorando. Se utilizan importes sin IVA.",
+                "ofertaAnormal": "Se considera presuntamente anormal la oferta económica que sea un 20% inferior a la media de las ofertas presentadas. La Mesa solicita una justificación de viabilidad y concede un plazo máximo de cinco días hábiles para presentarla. Tras valorar la justificación y los informes técnicos, puede excluir la oferta."
+            },
+            "cierre": {
+                "fecha": "09/12/2026",
+                "hora": "13:00:59",
+                "plataforma": "Perfil del contratante de la Corporació Catalana de Mitjans Audiovisuals, en la Plataforma de Serveis de Contractació Pública de Catalunya.",
+                "presentacion": "Electrónica, mediante la herramienta Sobre Digital.",
+                "confirmado": true
+            }
+        }
+    ]
+}

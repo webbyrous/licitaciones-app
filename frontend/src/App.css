@@ -1,0 +1,583 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  display: block;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+main {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 40px 24px;
+  font-family: Arial, sans-serif;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+/* Tema claro */
+.tema-claro {
+  --fondo: #f1f5f9;
+  --tarjeta: #ffffff;
+  --texto: #1e293b;
+  --texto-secundario: #64748b;
+  --borde: #e2e8f0;
+  --acento: #087e8b;
+  --acento-hover: #06636d;
+  --sombra: rgba(15, 23, 42, 0.06);
+
+  background-color: var(--fondo);
+  color: var(--texto);
+}
+
+/* Tema oscuro */
+.tema-oscuro {
+  --fondo: #111827;
+  --tarjeta: #1e293b;
+  --texto: #f1f5f9;
+  --texto-secundario: #cbd5e1;
+  --borde: #334155;
+  --acento: #67d5df;
+  --acento-hover: #a5f3fc;
+  --sombra: rgba(0, 0, 0, 0.2);
+
+  background-color: var(--fondo);
+  color: var(--texto);
+}
+
+header {
+  margin-bottom: 32px;
+}
+
+header h1 {
+  margin-bottom: 10px;
+  color: var(--texto);
+  font-size: 2rem;
+}
+
+header p {
+  color: var(--texto-secundario);
+  line-height: 1.6;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: var(--texto);
+  font-size: 1.25rem;
+}
+
+section {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 1000px) {
+  section {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  section {
+    grid-template-columns: 1fr;
+  }
+}
+
+article {
+  padding: 24px;
+  background-color: var(--tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px var(--sombra);
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+article h3 {
+  margin-top: 0;
+  margin-bottom: 18px;
+  color: var(--texto);
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+article p {
+  margin: 10px 0;
+  color: var(--texto-secundario);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+article strong {
+  color: var(--texto);
+}
+
+article a {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--acento);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+article a:hover {
+  color: var(--acento-hover);
+  text-decoration: underline;
+}
+
+.boton-tema {
+  position: fixed;
+  top: 20px;
+  right: 24px;
+  z-index: 1000;
+  padding: 10px 16px;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  background-color: var(--tarjeta);
+  color: var(--texto);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 8px var(--sombra);
+}
+
+.boton-tema:hover {
+  border-color: var(--acento);
+}
+
+.boton-tema:focus-visible,
+article a:focus-visible {
+  outline: 2px solid var(--acento);
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 28px 16px;
+  }
+
+  header h1 {
+    font-size: 1.6rem;
+  }
+
+  section {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.tarjeta-licitacion {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.etiqueta-tipo {
+  align-self: flex-start;
+  padding: 6px 10px;
+  margin-bottom: 14px;
+  border-radius: 20px;
+  background-color: var(--fondo);
+  color: var(--acento);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.expediente {
+  font-size: 0.82rem;
+}
+
+.datos-licitacion {
+  margin-top: 12px;
+}
+
+.datos-licitacion>p {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.datos-licitacion>p strong {
+  font-size: 0.85rem;
+}
+
+.presupuestos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.presupuestos>div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  background-color: var(--fondo);
+}
+
+.presupuestos span {
+  color: var(--texto-secundario);
+  font-size: 0.78rem;
+}
+
+.presupuestos strong {
+  color: var(--texto);
+  font-size: 1rem;
+}
+
+.enlace-expediente {
+  align-self: flex-start;
+  margin-top: auto;
+  padding-top: 22px;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 400px) {
+  .presupuestos {
+    grid-template-columns: 1fr;
+  }
+}
+
+.criterios-busqueda {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  text-align: center;
+  gap: 12px 28px;
+  padding: 14px 0;
+  margin-bottom: 24px;
+  border-top: 1px solid var(--borde);
+  border-bottom: 1px solid var(--borde);
+  color: var(--texto-secundario);
+  font-size: 0.9rem;
+}
+
+.criterios-busqueda strong {
+  color: var(--texto);
+  font-weight: 600;
+}
+
+
+/* Detalles del análisis de cada licitación */
+.detalle-licitacion {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Clasificación de relevancia temática */
+.relevancia {
+  padding: 14px;
+  border-radius: 8px;
+  background-color: var(--color-superficie-secundaria);
+}
+
+.relevancia strong {
+  text-transform: capitalize;
+}
+
+.relevancia p {
+  margin: 8px 0 0;
+}
+
+/* Apartados desplegables */
+.detalle-licitacion details {
+  border: 1px solid var(--color-borde);
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.detalle-licitacion summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.detalle-licitacion details p {
+  line-height: 1.6;
+  margin: 12px 0;
+}
+
+/* Tabla del baremo */
+.detalle-licitacion table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 14px;
+}
+
+.detalle-licitacion th,
+.detalle-licitacion td {
+  border: 1px solid var(--color-borde);
+  padding: 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.detalle-licitacion th {
+  font-weight: 600;
+}
+
+/* Evitamos que la tabla rompa el diseño en móviles */
+@media (max-width: 650px) {
+  .detalle-licitacion {
+    overflow-wrap: anywhere;
+  }
+
+  .detalle-licitacion table {
+    font-size: 13px;
+  }
+
+  .detalle-licitacion th,
+  .detalle-licitacion td {
+    padding: 7px;
+  }
+}
+
+
+/* Fondo que cubre la aplicación y desenfoca el contenido */
+.fondo-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(9px);
+  -webkit-backdrop-filter: blur(9px);
+}
+
+/* Ventana emergente */
+.ventana-modal {
+  width: 100%;
+  max-width: 950px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--borde);
+  border-radius: 16px;
+  background-color: var(--tarjeta);
+  color: var(--texto);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+/* Cabecera fija */
+.cabecera-modal {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 24px;
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.cabecera-modal h2 {
+  margin: 10px 0 0;
+  font-size: 1.35rem;
+  line-height: 1.4;
+}
+
+.boton-cerrar-modal {
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 50%;
+  background: var(--color-superficie-secundaria);
+  color: var(--color-texto);
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* Contenido desplazable */
+.contenido-modal {
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.contenido-modal details {
+  margin-top: 16px;
+}
+
+.contenido-modal .relevancia {
+  margin-top: 18px;
+}
+
+.contenido-modal table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+/* Adaptación a móviles */
+@media (max-width: 600px) {
+  .fondo-modal {
+    padding: 10px;
+  }
+
+  .ventana-modal {
+    max-height: 95vh;
+    border-radius: 12px;
+  }
+
+  .cabecera-modal,
+  .contenido-modal {
+    padding: 16px;
+  }
+
+  .cabecera-modal h2 {
+    font-size: 1.1rem;
+  }
+}
+
+/* Botón moderno para consultar los detalles */
+.boton-detalles {
+  width: 100%;
+  margin-top: 18px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  background-color: var(--acento);
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.boton-detalles:hover {
+  background-color: var(--acento-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px var(--sombra);
+}
+
+.boton-detalles:active {
+  transform: translateY(0);
+}
+
+
+.boton-detalles:focus-visible {
+  outline: 3px solid var(--color-texto);
+  outline-offset: 3px;
+}
+
+
+/* Apartados del análisis dentro del modal */
+.apartado-modal {
+  margin-top: 16px;
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  background-color: var(--fondo);
+  overflow: hidden;
+}
+
+/* Cabecera de cada apartado */
+.apartado-modal summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 17px 20px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--texto);
+  font-weight: 650;
+  transition: background-color 0.2s ease;
+}
+
+.apartado-modal summary::-webkit-details-marker {
+  display: none;
+}
+
+.apartado-modal summary:hover {
+  background-color: var(--tarjeta);
+}
+
+.apartado-modal summary svg {
+  flex-shrink: 0;
+  color: var(--acento);
+}
+
+/* Contenido de cada apartado */
+.apartado-modal > p {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 10px 24px;
+  color: var(--texto);
+  line-height: 1.75;
+}
+
+/* Separación del contenido respecto a la cabecera */
+.apartado-modal[open] {
+  padding-bottom: 14px;
+}
+
+.apartado-modal[open] summary {
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--borde);
+}
+
+/* Tabla del baremo */
+.apartado-modal table {
+  width: calc(100% - 40px);
+  max-width: 900px;
+  margin: 12px auto 20px;
+  border-collapse: collapse;
+}
+
+.apartado-modal th,
+.apartado-modal td {
+  padding: 12px;
+  border: 1px solid var(--borde);
+  text-align: left;
+  vertical-align: top;
+  line-height: 1.5;
+}
+
+.apartado-modal th {
+  background-color: var(--tarjeta);
+  color: var(--texto);
+}
+
+/* Adaptación a móviles */
+@media (max-width: 600px) {
+  .apartado-modal summary {
+    padding: 15px;
+  }
+
+  .apartado-modal > p {
+    padding: 8px 16px;
+    font-size: 0.92rem;
+  }
+
+  .apartado-modal table {
+    width: calc(100% - 24px);
+    font-size: 0.82rem;
+  }
+
+  .apartado-modal th,
+  .apartado-modal td {
+    padding: 8px;
+  }
+}
+.titulo-licitacion {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.4;
+}
