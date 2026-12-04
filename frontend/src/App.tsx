@@ -93,7 +93,9 @@ function App() {
   useEffect(() => {
     const obtenerLicitaciones = async () => {
       try {
-        const respuesta = await fetch('http://localhost:3000/api/licitaciones')
+        const respuesta = await fetch(
+          'https://licitaciones-backend-8mkl.onrender.com/api/licitaciones'
+        )
         if (!respuesta.ok) {
           throw new Error('No se pudieron obtener las licitaciones')
         }
